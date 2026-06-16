@@ -1,0 +1,226 @@
+.rent-filter {
+  width: 300px;
+  flex-shrink: 0;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  align-self: flex-start;
+  position: sticky;
+  top: 120px;
+  animation: filterSlideIn 0.6s ease both;
+}
+
+@keyframes filterSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.rent-filter-head {
+  padding: 20px 18px 14px;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(135deg, var(--primary-light) 0%, #fff 100%);
+}
+
+.rent-filter-head h2 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.rent-filter-head p {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.rent-filter-clear {
+  padding: 0;
+  border: none;
+  background: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.rent-filter-clear:hover {
+  text-decoration: underline;
+}
+
+.rent-filter-labels {
+  list-style: none;
+  margin: 0;
+  padding: 14px 18px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  background: #fafafa;
+}
+
+.rent-filter-labels li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.rent-filter-labels svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.rent-filter-section {
+  border-bottom: 1px solid var(--border);
+}
+
+.rent-filter-section:last-child {
+  border-bottom: none;
+}
+
+.rent-filter-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  background: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: left;
+}
+
+.rent-filter-section-header:hover {
+  background: #fafafa;
+}
+
+.rent-filter-section-body {
+  padding: 0 10px 14px;
+}
+
+.rent-filter-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 10px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: none;
+  font-size: 13px;
+  color: var(--text-dark);
+  text-align: left;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.rent-filter-option span {
+  font-size: 11px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.rent-filter-option:hover {
+  background: var(--primary-light);
+}
+
+.rent-filter-option.active {
+  background: var(--primary-muted);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.rent-filter-option.active span {
+  color: var(--primary);
+}
+
+.rent-filter-chips-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 8px 4px;
+}
+
+.rent-filter-chip {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--bg-white);
+  font-size: 12px;
+  color: var(--text-dark);
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.rent-filter-chip:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: translateY(-1px);
+}
+
+.rent-filter-chip.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+  font-weight: 600;
+}
+
+.rent-budget-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 8px 10px;
+}
+
+.rent-budget-inputs input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+}
+
+.rent-budget-inputs input:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+.rent-budget-inputs span {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.rent-budget-apply {
+  display: block;
+  width: calc(100% - 16px);
+  margin: 0 8px 12px;
+  padding: 9px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--primary);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.rent-budget-apply:hover {
+  background: var(--primary-hover);
+}
+
+@media (max-width: 1024px) {
+  .rent-filter {
+    width: 100%;
+    position: static;
+  }
+}

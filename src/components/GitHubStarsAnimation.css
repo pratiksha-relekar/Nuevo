@@ -1,0 +1,129 @@
+.github-stars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.github-stars-loading {
+  color: var(--text-muted);
+}
+
+.github-stars-skeleton-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e8e8e8;
+  animation: githubStarsPulse 1.4s ease-in-out infinite;
+}
+
+.github-stars-skeleton-count {
+  width: 88px;
+  height: 24px;
+  border-radius: 6px;
+  background: #e8e8e8;
+  animation: githubStarsPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes githubStarsPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+.github-stars-avatars {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.github-stars-avatar {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 2px solid var(--bg-white);
+  background: var(--bg-white);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, z-index 0.2s ease;
+}
+
+.github-stars-avatar:hover {
+  z-index: 20;
+}
+
+.github-stars-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.github-stars-count {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.github-stars-icon {
+  color: #f5b301;
+  fill: #f5b301;
+}
+
+.github-stars-number {
+  font-variant-numeric: tabular-nums;
+}
+
+.github-stars-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.github-stars-section {
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border);
+  padding: 28px 24px 36px;
+}
+
+.github-stars-section-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.github-stars-section h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.github-stars-section p {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 640px) {
+  .github-stars-section {
+    padding: 24px 16px 32px;
+  }
+
+  .github-stars {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .github-stars-avatar {
+    margin-left: 0 !important;
+  }
+
+  .github-stars-avatars {
+    gap: 0;
+  }
+}

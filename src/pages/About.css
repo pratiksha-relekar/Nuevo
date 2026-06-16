@@ -1,0 +1,396 @@
+.about-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-page);
+}
+
+.about-hero {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+  padding: 48px 24px;
+}
+
+.about-hero-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.about-hero h1 {
+  margin: 0 0 14px;
+  font-size: 36px;
+  font-weight: 700;
+  color: white;
+}
+
+.about-tagline {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.95);
+  max-width: 720px;
+  line-height: 1.5;
+  letter-spacing: -0.2px;
+}
+
+.about-content {
+  flex: 1;
+  padding: 48px 24px;
+}
+
+.about-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.about-intro {
+  margin-bottom: 56px;
+}
+
+.about-story {
+  margin-bottom: 56px;
+  padding-top: 48px;
+  border-top: 1px solid var(--border);
+}
+
+.about-what-we-do {
+  margin-bottom: 56px;
+  padding-top: 48px;
+  border-top: 1px solid var(--border);
+}
+
+.about-who-we-serve {
+  margin-bottom: 56px;
+  padding-top: 48px;
+  border-top: 1px solid var(--border);
+}
+
+.about-approach {
+  margin-bottom: 56px;
+  padding-top: 48px;
+  border-top: 1px solid var(--border);
+}
+
+.about-trust {
+  margin-bottom: 56px;
+  padding-top: 48px;
+  border-top: 1px solid var(--border);
+}
+
+.about-mission,
+.about-vision,
+.about-values,
+.about-looking-ahead,
+.about-promise {
+  margin-bottom: 56px;
+  padding-top: 48px;
+  border-top: 1px solid var(--border);
+}
+
+.about-intro h2,
+.about-story h2,
+.about-what-we-do h2,
+.about-who-we-serve h2,
+.about-approach h2,
+.about-trust h2,
+.about-mission h2,
+.about-vision h2,
+.about-values h2,
+.about-looking-ahead h2,
+.about-promise h2 {
+  margin: 0 0 20px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.about-intro p,
+.about-story p,
+.about-mission p,
+.about-vision p,
+.about-looking-ahead p,
+.about-promise p {
+  margin: 0 0 18px;
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.8;
+  max-width: 900px;
+}
+
+.about-mission p,
+.about-vision p {
+  margin-bottom: 0;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.about-looking-ahead .about-closing,
+.about-promise .about-closing {
+  margin-bottom: 0;
+}
+
+.about-story .story-lead {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.about-intro .about-closing,
+.about-story .about-closing,
+.about-who-we-serve .about-closing,
+.about-trust .about-closing,
+.about-looking-ahead .about-closing,
+.about-promise .about-closing {
+  margin-bottom: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-dark);
+  max-width: 900px;
+}
+
+.who-we-serve-intro {
+  margin: 0 0 20px;
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.who-we-serve-list {
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px 32px;
+  max-width: 900px;
+}
+
+.who-we-serve-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 15px;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.who-we-serve-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 7px;
+  height: 7px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+
+.approach-intro {
+  margin: 0 0 28px;
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.approach-card {
+  padding: 28px 24px;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  border-top: 3px solid var(--primary);
+}
+
+.approach-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 14px;
+  background: var(--primary);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+.approach-card h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.approach-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.trust-list {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px 24px;
+}
+
+.trust-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 18px;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  font-size: 15px;
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+.trust-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  background: var(--primary-light);
+  color: var(--primary);
+  border-radius: 50%;
+  margin-top: 1px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.value-card {
+  padding: 24px;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  border-left: 3px solid var(--primary);
+}
+
+.value-card h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.value-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.what-we-do-intro {
+  margin: 0 0 28px;
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.8;
+  max-width: 900px;
+}
+
+.what-we-do-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.what-we-do-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 22px;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.what-we-do-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  background: var(--primary-light);
+  color: var(--primary);
+  border-radius: 50%;
+  margin-top: 2px;
+}
+
+.what-we-do-item h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.what-we-do-item p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .what-we-do-list,
+  .who-we-serve-list {
+    grid-template-columns: 1fr;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .about-hero {
+    padding: 36px 16px;
+  }
+
+  .about-hero h1 {
+    font-size: 28px;
+  }
+
+  .about-tagline {
+    font-size: 17px;
+  }
+
+  .about-content {
+    padding: 32px 16px;
+  }
+
+  .trust-list {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}

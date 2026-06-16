@@ -1,0 +1,205 @@
+.corporate-cta {
+  padding: 40px 24px 48px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.corporate-cta-inner {
+  position: relative;
+  overflow: hidden;
+  padding: 32px 36px;
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 50%, #4d8fff 100%);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  opacity: 0;
+  transform: translateY(32px) scale(0.98);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+}
+
+.corporate-cta.is-visible .corporate-cta-inner {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  box-shadow: 0 20px 48px rgba(27, 111, 255, 0.22);
+}
+
+.corporate-cta-inner:hover {
+  box-shadow: 0 28px 56px rgba(27, 111, 255, 0.28);
+  transform: translateY(-4px) scale(1);
+}
+
+.corporate-cta-shine {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.12),
+    transparent
+  );
+  pointer-events: none;
+  animation: ctaShine 4s ease-in-out infinite;
+}
+
+.corporate-cta.is-visible .corporate-cta-shine {
+  animation-play-state: running;
+}
+
+@keyframes ctaShine {
+  0% { left: -100%; }
+  45%, 100% { left: 140%; }
+}
+
+.corporate-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  flex: 1;
+  min-width: 280px;
+  opacity: 0;
+  transform: translateX(-20px);
+  transition:
+    opacity 0.6s ease 0.15s,
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+}
+
+.corporate-cta.is-visible .corporate-content {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.corporate-icon {
+  color: rgba(255, 255, 255, 0.9);
+  flex-shrink: 0;
+  animation: iconFloat 3s ease-in-out infinite;
+}
+
+@keyframes iconFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.corporate-copy h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+}
+
+.corporate-copy p {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.5;
+  max-width: 520px;
+}
+
+.corporate-btn {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  background: white;
+  color: var(--primary-dark);
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  text-decoration: none;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateX(24px);
+  transition:
+    opacity 0.6s ease 0.3s,
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.3s,
+    box-shadow 0.25s ease,
+    color 0.2s ease;
+}
+
+.corporate-cta.is-visible .corporate-btn {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.corporate-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent 30%,
+    rgba(27, 111, 255, 0.08) 50%,
+    transparent 70%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.5s ease;
+}
+
+.corporate-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+  color: var(--primary);
+}
+
+.corporate-btn:hover::before {
+  transform: translateX(100%);
+}
+
+.corporate-btn-arrow {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.corporate-btn:hover .corporate-btn-arrow {
+  transform: translateX(5px);
+}
+
+@media (max-width: 640px) {
+  .corporate-cta-inner {
+    padding: 24px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .corporate-btn {
+    width: 100%;
+    justify-content: center;
+    transform: translateY(16px);
+  }
+
+  .corporate-cta.is-visible .corporate-btn {
+    transform: translateY(0);
+  }
+
+  .corporate-btn:hover {
+    transform: translateY(-2px) scale(1.01);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .corporate-cta-inner,
+  .corporate-content,
+  .corporate-btn {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .corporate-cta-shine,
+  .corporate-icon {
+    animation: none;
+  }
+}

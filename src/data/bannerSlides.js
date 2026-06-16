@@ -1,0 +1,38 @@
+export const bannerSlides = [
+  {
+    id: 1,
+    image: '/images/banners/slide-laptops.jpg',
+    tag: 'Most Popular',
+    title: 'Premium Laptops on Rent',
+    subtitle: 'i5 & i7 laptops from ₹2,040/month — doorstep delivery across India',
+    cta: 'Browse Laptops',
+    link: '#laptops',
+  },
+  {
+    id: 2,
+    image: '/images/banners/slide-desktops.jpg',
+    tag: 'Work From Home',
+    title: 'Desktops & Workstations',
+    subtitle: 'Powerful PCs for teams, startups, and remote professionals',
+    cta: 'Explore Desktops',
+    link: '#desktops',
+  },
+  {
+    id: 3,
+    image: '/images/banners/slide-displays.jpg',
+    tag: 'Corporate Ready',
+    title: 'Monitors & Display Panels',
+    subtitle: '27" to 55" displays for meetings, events, and presentations',
+    cta: 'View Displays',
+    link: '#tvs',
+  },
+  {
+    id: 4,
+    image: '/images/banners/slide-office.jpg',
+    tag: 'Zero Ownership Cost',
+    title: 'Complete IT Setup on Rent',
+    subtitle: 'Laptops, printers, networking & accessories — one platform',
+    cta: 'Shop Now',
+    link: '#shop',
+  },
+]

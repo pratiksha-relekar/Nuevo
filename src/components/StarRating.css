@@ -1,0 +1,13 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.star-rating .star {
+  color: #e0e0e0;
+}
+
+.star-rating .star.filled {
+  color: #ffc107;
+}
